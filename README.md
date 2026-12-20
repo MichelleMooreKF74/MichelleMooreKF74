@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hello, I'm MichelleMooreKF74 🔐
 
-<!--
-**MichelleMooreKF74/MichelleMooreKF74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer who loves gardening
 
-Here are some ideas to get you started:
+**Any fun fact?**
+I enjoy reading other people's dotfiles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Conversational Dutch.
+
+**What do you work with?**
+C#, TypeScript & Next.js, Lua, Python, Go & Rust, R, Swift & iOS.
+
+**What are you working on right now?**
+Building a bot for personal use; Learning Bash and Elixir; Exploring self-hosting.
